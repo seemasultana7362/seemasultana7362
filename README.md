@@ -1,3 +1,7 @@
+<p align="center">
+  <img src="https://readme-typing-svg.herokuapp.com?color=00F7FF&center=true&vCenter=true&lines=Machine+Learning+Engineer;Data+Science+Enthusiast;Python+Developer;Future+Tech+Leader">
+</p>
+
 <h1 align="center">Hi 👋, I'm Seema Sultana</h1>
 <h3 align="center">ML Engineer in progress | Data Science | Power BI | Python</h3>
 
