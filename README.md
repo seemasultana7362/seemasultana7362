@@ -1,16 +1,33 @@
-## Hi there 👋
+<h1 align="center">Hi 👋, I'm Seema Sultana</h1>
+<h3 align="center">ML Engineer in progress | Data Science | Power BI | Python</h3>
 
-<!--
-**seemasultana7362/seemasultana7362** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+---
 
-Here are some ideas to get you started:
+## 🚀 About Me 
+- 🤖 Building Machine Learning Projects  
+- 📊 Data Analytics & Power BI Enthusiast  
+- 🧠 Interested in AI, Data & Scalable Systems  
+- 🎯 Goal: Top ML Engineer + Research + Big Tech  
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+---
+
+## 🛠️ Tech Stack
+**Languages:** Python, SQL  
+**ML & Data:** Pandas, Numpy, Scikit-learn, Power BI  
+**Tools:** Git, GitHub, VS Code, Jupyter  
+**Domains:** Machine Learning, Data Analytics, AI Systems  
+
+---
+
+## 📌 Current Focus
+- Building real-world ML projects  
+- Data analytics dashboards  
+- Scalable AI systems  
+- Preparing for internships
+  
+---
+
+## 🌐 Connect with me
+- Email: sultanaseema385@gmail.com   
+- Portfolio: coming soon  
+
