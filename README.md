@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="https://readme-typing-svg.herokuapp.com?color=1F3A93&center=true&vCenter=true&lines=Machine+Learning+Engineer;Data+Science+Enthusiast;Python+Developer;Future+Tech+Leader">
+  <img src="https://readme-typing-svg.herokuapp.com?color=1F3A93&center=true&vCenter=true&lines=Machine+Learning+Engineer;Data+Science+Enthusiast;Full+Stack+Developer;Future+Tech+Leader">
 </p>
 
 
